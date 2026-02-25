@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-medical-primary: #00B4D8;
+  --color-medical-secondary: #48CAE4;
+  --color-medical-accent: #90E0EF;
+  --color-medical-dark: #0077B6;
+  --color-medical-bg: #F8FAFC;
+  --color-medical-text: #1E293B;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-medical-bg text-medical-text font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+.glass {
+  @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.glass-dark {
+  @apply bg-slate-900/70 backdrop-blur-md border border-slate-700/20 shadow-xl;
+}
+
+.medical-gradient {
+  @apply bg-gradient-to-br from-medical-primary via-medical-secondary to-medical-accent;
+}

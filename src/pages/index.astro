@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navigation from '../components/Navigation.astro';
+import DashboardSummary from '../components/DashboardSummary.vue';
+---
+
+<BaseLayout title="Dashboard">
+	<Navigation slot="sidebar" />
+	
+	<div class="max-w-6xl mx-auto">
+		<DashboardSummary client:load />
+	</div>
+</BaseLayout>

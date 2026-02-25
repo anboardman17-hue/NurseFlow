@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navigation from '../components/Navigation.astro';
+import InventoryManager from '../components/InventoryManager.vue';
+---
+
+<BaseLayout title="Inventory Management">
+	<Navigation slot="sidebar" />
+	
+	<div class="max-w-6xl mx-auto">
+		<InventoryManager client:load />
+	</div>
+</BaseLayout>
